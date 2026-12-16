@@ -9,6 +9,7 @@
 ## 📕 [Latest technical blog posts](https://samwize.com)
 
 <!-- BLOG-POST-LIST:START -->
+- [GitHub Pull Request Artifacts Make Agent PRs Readable Again](https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/)
 - [T3 Code and OpenCode Sit at Different Layers](https://samwize.com/2026/12/15/t3-code-and-opencode-sit-at-different-layers/)
 - [Google AI Ultra Credits Cover Cloud Compute and Gemini API Too](https://samwize.com/2026/12/14/google-ai-ultra-credits-work-for-cloud-compute-and-api/)
 - [Why I&#39;m Tempted by Google AI Ultra](https://samwize.com/2026/12/14/why-im-tempted-by-google-ai-ultra/)
@@ -16,7 +17,6 @@
 - [I Accidentally Got Claude Code and Codex Talking](https://samwize.com/2026/11/19/i-accidentally-got-claude-code-and-codex-talking/)
 - [PR Screenshots Don&#39;t Eat Your GitHub Repo&#39;s 10 GB](https://samwize.com/2026/11/13/github-pr-attachments-dont-count-toward-repo-storage/)
 - [My Claude Code Harness: Swap the Project CLAUDE.md for My Own](https://samwize.com/2026/11/11/claude-code-override-project-claude-md/)
-- [Where to Store Large Files for GitHub Repos: LFS, R2, S3 and iCloud](https://samwize.com/2026/11/09/keep-the-repo-light-fetch-the-big-files/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌏 Other websites
