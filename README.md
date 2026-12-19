@@ -9,6 +9,7 @@
 ## 📕 [Latest technical blog posts](https://samwize.com)
 
 <!-- BLOG-POST-LIST:START -->
+- [Trying OpenPencil Instead of Paying $20/Month for Design MCP Tools](https://samwize.com/2026/12/19/trying-openpencil-as-a-free-design-mcp-tool/)
 - [GitHub Pull Request Artifacts Make Agent PRs Readable Again](https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/)
 - [T3 Code and OpenCode Sit at Different Layers](https://samwize.com/2026/12/15/t3-code-and-opencode-sit-at-different-layers/)
 - [Google AI Ultra Credits Cover Cloud Compute and Gemini API Too](https://samwize.com/2026/12/14/google-ai-ultra-credits-work-for-cloud-compute-and-api/)
@@ -16,7 +17,6 @@
 - [Using T3 Code With Both ChatGPT and Claude Subscriptions](https://samwize.com/2026/12/06/t3-code-with-chatgpt-and-claude-subscriptions/)
 - [I Accidentally Got Claude Code and Codex Talking](https://samwize.com/2026/11/19/i-accidentally-got-claude-code-and-codex-talking/)
 - [PR Screenshots Don&#39;t Eat Your GitHub Repo&#39;s 10 GB](https://samwize.com/2026/11/13/github-pr-attachments-dont-count-toward-repo-storage/)
-- [My Claude Code Harness: Swap the Project CLAUDE.md for My Own](https://samwize.com/2026/11/11/claude-code-override-project-claude-md/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌏 Other websites
