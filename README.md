@@ -9,6 +9,7 @@
 ## 📕 [Latest technical blog posts](https://samwize.com)
 
 <!-- BLOG-POST-LIST:START -->
+- [Trying Formal Methods in an iOS App With TLA+](https://samwize.com/2026/12/25/formal-methods-for-ios-with-tla-plus/)
 - [Trying OpenPencil Instead of Paying $20/Month for Design MCP Tools](https://samwize.com/2026/12/19/trying-openpencil-as-a-free-design-mcp-tool/)
 - [GitHub Pull Request Artifacts Make Agent PRs Readable Again](https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/)
 - [T3 Code and OpenCode Sit at Different Layers](https://samwize.com/2026/12/15/t3-code-and-opencode-sit-at-different-layers/)
@@ -16,7 +17,6 @@
 - [Why I&#39;m Tempted by Google AI Ultra](https://samwize.com/2026/12/14/why-im-tempted-by-google-ai-ultra/)
 - [Using T3 Code With Both ChatGPT and Claude Subscriptions](https://samwize.com/2026/12/06/t3-code-with-chatgpt-and-claude-subscriptions/)
 - [I Accidentally Got Claude Code and Codex Talking](https://samwize.com/2026/11/19/i-accidentally-got-claude-code-and-codex-talking/)
-- [PR Screenshots Don&#39;t Eat Your GitHub Repo&#39;s 10 GB](https://samwize.com/2026/11/13/github-pr-attachments-dont-count-toward-repo-storage/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌏 Other websites
