@@ -9,6 +9,7 @@
 ## 📕 [Latest technical blog posts](https://samwize.com)
 
 <!-- BLOG-POST-LIST:START -->
+- [Driving My iPhone with Skydive to Test iOS Apps](https://samwize.com/2026/12/28/driving-my-iphone-with-skydive/)
 - [How Usage Resets Work Differently Across Codex, Claude, and Antigravity](https://samwize.com/2026/12/25/how-usage-resets-work-differently-across-codex-claude-and-antigravity/)
 - [Trying Formal Methods in an iOS App With TLA+](https://samwize.com/2026/12/25/formal-methods-for-ios-with-tla-plus/)
 - [Trying OpenPencil Instead of Paying $20/Month for Design MCP Tools](https://samwize.com/2026/12/19/trying-openpencil-as-a-free-design-mcp-tool/)
@@ -16,7 +17,6 @@
 - [T3 Code and OpenCode Sit at Different Layers](https://samwize.com/2026/12/15/t3-code-and-opencode-sit-at-different-layers/)
 - [Google AI Ultra Credits Cover Cloud Compute and Gemini API Too](https://samwize.com/2026/12/14/google-ai-ultra-credits-work-for-cloud-compute-and-api/)
 - [Why I&#39;m Tempted by Google AI Ultra](https://samwize.com/2026/12/14/why-im-tempted-by-google-ai-ultra/)
-- [Using T3 Code With Both ChatGPT and Claude Subscriptions](https://samwize.com/2026/12/06/t3-code-with-chatgpt-and-claude-subscriptions/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌏 Other websites
