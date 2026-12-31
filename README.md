@@ -9,6 +9,7 @@
 ## 📕 [Latest technical blog posts](https://samwize.com)
 
 <!-- BLOG-POST-LIST:START -->
+- [Upgrading ChatGPT, Gemini, Grok or Claude to $200: Which Gives More Value?](https://samwize.com/2027/01/01/upgrading-ai-plans-to-200-which-gives-more-value/)
 - [Driving My iPhone with Skydive to Test iOS Apps](https://samwize.com/2026/12/28/driving-my-iphone-with-skydive/)
 - [How Usage Resets Work Differently Across Codex, Claude, and Antigravity](https://samwize.com/2026/12/25/how-usage-resets-work-differently-across-codex-claude-and-antigravity/)
 - [Trying Formal Methods in an iOS App With TLA+](https://samwize.com/2026/12/25/formal-methods-for-ios-with-tla-plus/)
@@ -16,7 +17,6 @@
 - [GitHub Pull Request Artifacts Make Agent PRs Readable Again](https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/)
 - [T3 Code and OpenCode Sit at Different Layers](https://samwize.com/2026/12/15/t3-code-and-opencode-sit-at-different-layers/)
 - [Google AI Ultra Credits Cover Cloud Compute and Gemini API Too](https://samwize.com/2026/12/14/google-ai-ultra-credits-work-for-cloud-compute-and-api/)
-- [Why I&#39;m Tempted by Google AI Ultra](https://samwize.com/2026/12/14/why-im-tempted-by-google-ai-ultra/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🌏 Other websites
